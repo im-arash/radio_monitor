@@ -55,3 +55,9 @@ ui_*.h
 # VS Code / JetBrains (CLION)
 .vscode/
 .idea/
+
+
+# Local generated source dump / helper script
+fullcode.txt
+combine.py
+transmitter/temp/
