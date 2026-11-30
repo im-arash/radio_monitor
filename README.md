@@ -153,6 +153,8 @@ I tried to apply SOLID as much as possible for this scale without overengineerin
 Theme Color Selection with presets
 
 <img width="1273" height="755" alt="image" src="https://github.com/user-attachments/assets/74f14768-9fe6-4234-a494-75ddff224848" />
+<img width="1276" height="752" alt="image" src="https://github.com/user-attachments/assets/9d3e786a-9697-48d9-8fda-76035253e383" />
+
 <img width="1272" height="754" alt="image" src="https://github.com/user-attachments/assets/523a4c22-8e20-496f-bc29-d80b637e979f" />
 
 
